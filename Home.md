@@ -2,7 +2,7 @@
 
 Those scripts are here to provide the first few function required to quickly simulate the data acquisition process from an ideal 0D spectrometer to any (relativly) realstic scanner to the reconstructed image.
 
-## The work flow for scanners is as follows:
+## The work flow for the simulation is as follows:
 
 1. Define the access path to the required other packages. This are typically the sphericalHarmonics and  ScannerDesign packages.,
 2. Loading the scanner coil's model. It is made of at least the spherical harmonics coefficient, the radius in which they are define and the nominal current used for the coil.,
